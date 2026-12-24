@@ -27,23 +27,26 @@
 
 <h2>2. Ce face aplicația (și ce nu face)</h2>
 <ul>
-  <li>Controlează blitzul / lanterna dispozitivului (mod continuu, intensitate unde e suportată, clipiri, semnal SOS pe lumină).</li>
+  <li>Controlează blitzul / lanterna dispozitivului: lumină continuă, intensitate pe 5 niveluri unde dispozitivul permite, și clipiri de la 1 la 10 pe secundă.</li>
+  <li>Poate afișa un semnal SOS pe lumină. Este doar un model luminos și nu apelează 112 sau serviciile de urgență.</li>
+  <li>Poate porni semnalizarea rutieră: clipire la interval fix, cu intensitate maximă. Este doar un semnal luminos pe telefon.</li>
   <li>Poate transmite un mesaj în cod Morse pe lumină. Textul rămâne pe telefon și nu ne este trimis.</li>
   <li>Poate afișa o lumină de veghe pe ecran, în culori, și un mod noapte cu lumină roșie.</li>
+  <li>Limba se alege din Setări. Până alegi o limbă, aplicația folosește limba telefonului. Alegerea rămâne pe telefon și nu ne este trimisă.</li>
   <li>Pe Android, widgetul de pe ecranul principal și dala din setările rapide pot aprinde sau stinge lanterna fără a deschide aplicația.</li>
-  <li>Salvează local preferințe (ex.: pornire automată, oprire la ieșire, mod, intensitate, stare „fără reclame”).</li>
+  <li>Salvează local preferințe (ex.: limbă, pornire automată, oprire la ieșire, mod, intensitate, stare „fără reclame”).</li>
 </ul>
 <p><strong>Nu</strong> creăm conturi, <strong>nu</strong> facem fotografii sau înregistrări video, <strong>nu</strong> accesăm agenda, locația GPS, microfonul sau fișierele tale, și <strong>nu</strong> operăm un server propriu care să stocheze profilul tău. Aplicația nu citește și nu afișează nivelul bateriei.</p>
 <p>Permisiunea de cameră (unde este solicitată de sistem) servește exclusiv la controlul blitzului, nu la captură de imagine. Aceeași permisiune poate fi cerută când folosești widgetul sau dala rapidă, dacă telefonul nu permite altfel aprinderea luminii.</p>
 
 <h2>3. Date pe dispozitiv</h2>
-<p>Preferințele, mesajul Morse din sesiunea curentă și starea achiziției „fără reclame” rămân în stocarea locală a aplicației. Dispar la dezinstalare (sau când sistemul șterge datele aplicației). Noi nu le primim.</p>
+<p>Preferințele, inclusiv limba aleasă, mesajul Morse din sesiunea curentă și starea achiziției „fără reclame” rămân în stocarea locală a aplicației. Dispar la dezinstalare (sau când sistemul șterge datele aplicației). Noi nu le primim.</p>
 
 <h2>4. Reclame (Google AdMob)</h2>
 <p>În varianta gratuită, aplicația afișează reclame prin <strong>Google Mobile Ads / AdMob</strong>:</p>
 <ul>
   <li><strong>Banner</strong> – bandă de reclamă pe ecranul principal (când este încărcată).</li>
-  <li><strong>Interstitial</strong> – reclamă pe ecran întreg, de regulă după oprirea lanternei. Primele opriri sunt fără această reclamă, apoi apare cel mult o dată la câteva minute. Nu este afișată după folosirea modului SOS.</li>
+  <li><strong>Interstitial</strong> – reclamă pe ecran întreg, de regulă după oprirea lanternei. Primele două opriri eligibile sunt fără această reclamă, apoi apare cel mult o dată la 7 minute. Nu este afișată după semnalul SOS și nici după semnalizarea rutieră.</li>
 </ul>
 <p>Dacă cumperi eliminarea reclamelor, SDK-ul de reclame nu mai servește anunțuri în sesiunea respectivă (starea premium este păstrată local și poate fi restaurată cu același cont de magazin).</p>
 <p>Widgetul și dala rapidă aprind lanterna fără ecranul aplicației, deci fără reclamă în acel moment.</p>
@@ -114,13 +117,13 @@
 <p lang="en">Where GDPR / Romanian law applies, the controller is <strong>Cojocaru Victor-Petru</strong>, Giurgiu municipality, Romania. Privacy requests: <a href="mailto:confitherapy@gmail.com">confitherapy@gmail.com</a>. We do not show other personal contact details inside the app UI; the identity above appears here because naming the controller is legally required.</p>
 
 <h2 lang="en">2. What the app does</h2>
-<p lang="en">Controls the device torch (continuous light, intensity when supported, blink rates, light-based SOS pattern), can send a Morse message on the light, and can show a coloured night light or a red night mode. On Android, the home-screen widget and the quick-settings tile can turn the torch on or off without opening the app. The typed Morse text stays on the phone and is not sent to us. The app does <strong>not</strong> create accounts, take photos/videos, access contacts, GPS, microphone or your files, read or show the battery level, and we do not run our own backend that stores a user profile. Camera permission, where requested by the OS, is only to drive the flash hardware, including from the widget or tile if the phone requires it.</p>
+<p lang="en">Controls the device torch: continuous light, intensity on 5 levels when the device supports it, and blinking from 1 to 10 times per second. It can show a light-based SOS pattern, which is only a light signal and does not call 112 or emergency services. It can start road hazard signalling: blinking at a fixed interval, at maximum intensity. This is only a light signal on the phone. It can send a Morse message on the light; the typed text stays on the phone and is not sent to us. It can show a coloured night light on the screen and a red night mode. The language is chosen in Settings. Until you choose a language, the app uses the phone language. The choice stays on the phone and is not sent to us. On Android, the home-screen widget and the quick-settings tile can turn the torch on or off without opening the app. The app does <strong>not</strong> create accounts, take photos/videos, access contacts, GPS, microphone or your files, read or show the battery level, and we do not run our own backend that stores a user profile. Camera permission, where requested by the OS, is only to drive the flash hardware, including from the widget or tile if the phone requires it.</p>
 
 <h2 lang="en">3. On-device data</h2>
-<p lang="en">Preferences, the current Morse message and the “ads removed” flag are stored locally and are removed when you uninstall (or clear app data). We do not receive them.</p>
+<p lang="en">Preferences, including the chosen language, the current Morse message and the “ads removed” flag are stored locally and are removed when you uninstall (or clear app data). We do not receive them.</p>
 
 <h2 lang="en">4. Advertising (Google AdMob)</h2>
-<p lang="en">The free build shows <strong>banner</strong> ads and <strong>interstitial</strong> full-screen ads (typically after turning the torch off; the first stops are free, then at most once every few minutes; not after SOS). The widget and tile turn the light on without the app screen, so no ad is shown at that moment. Google’s Mobile Ads SDK may process advertising IDs, IP address (and coarse location derived from IP), device/app info, ad and product interactions, and diagnostics, subject to your consent and device settings. See <a href="https://policies.google.com/privacy" rel="noopener">Google’s Privacy Policy</a> and AdMob user information. Consent in the EEA/UK/Switzerland (and elsewhere as required) is handled via Google’s <strong>UMP</strong>; reopen choices from the ads text at the bottom of Settings when available. Refusing consent does not block the app and does not replace the remove-ads purchase. Google may serve limited, non-personalised ads, or no ad. On iOS, Apple’s App Tracking Transparency prompt may also appear.</p>
+<p lang="en">The free build shows <strong>banner</strong> ads and <strong>interstitial</strong> full-screen ads (typically after turning the torch off; the first two eligible stops are free, then at most once every 7 minutes; not after SOS and not after road hazard signalling). The widget and tile turn the light on without the app screen, so no ad is shown at that moment. Google’s Mobile Ads SDK may process advertising IDs, IP address (and coarse location derived from IP), device/app info, ad and product interactions, and diagnostics, subject to your consent and device settings. See <a href="https://policies.google.com/privacy" rel="noopener">Google’s Privacy Policy</a> and AdMob user information. Consent in the EEA/UK/Switzerland (and elsewhere as required) is handled via Google’s <strong>UMP</strong>; reopen choices from the ads text at the bottom of Settings when available. Refusing consent does not block the app and does not replace the remove-ads purchase. Google may serve limited, non-personalised ads, or no ad. On iOS, Apple’s App Tracking Transparency prompt may also appear.</p>
 
 <h2 lang="en">5. In-app purchases</h2>
 <p lang="en">The one-time “remove ads” product is processed by Google Play or Apple. The price is the one shown by the store, in your account currency. We never receive your card details. The store confirms purchase/restore status to the app, which stores a local premium flag.</p>
